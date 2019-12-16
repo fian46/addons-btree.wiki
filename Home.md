@@ -9,5 +9,27 @@ clone or download the addons folder and put it on your project, then activate th
 * the addons work only with single script but you can combine multiple tree in one parent. for example you can separate animation tree from logic tree
 
 ![mtree](https://user-images.githubusercontent.com/13792627/70871940-63c54300-1fe7-11ea-9f53-676c5f893423.png)
+## 3. How to use
+* in any node add BTREE node as it children. that node must have a script ! or the plugins will error.
+
+![create](https://user-images.githubusercontent.com/13792627/70872028-52c90180-1fe8-11ea-80bc-b39dc606cb62.png)
+* select BTREE node and switch to tree editor window
+
+![5](https://user-images.githubusercontent.com/13792627/70872090-c10dc400-1fe8-11ea-8213-fe517ce4b4ff.png)
+* you also need a node to connect to the root or it will not running
+* to create a task / leaf node, you need to make a function with name start with "task_*()". for example to scan input the function name can be something like  "task_capture_input(task)" the function also need to accept one argument. this argument is flow control
+* the "task" argument for every task you can call succeed() to complete success or failed() to complete failed. if you not called anything then the task status is running. that means in the next tick it will called again until you call succeed() or failed()
+
+![6](https://user-images.githubusercontent.com/13792627/70872235-e949f280-1fe9-11ea-8f5b-67c9a7834b4c.png)
+
+![7](https://user-images.githubusercontent.com/13792627/70872236-ecdd7980-1fe9-11ea-9da8-b0268c318b25.png) 
+
+* You can also passing argument to the task from the tree editor. this is useful when creating some kind of dialogue system for NPC or to play some animation.
+
+![8](https://user-images.githubusercontent.com/13792627/70872323-958bd900-1fea-11ea-931c-2bc5f400c58f.png)
+
+![9](https://user-images.githubusercontent.com/13792627/70872347-cbc95880-1fea-11ea-8482-ba94b1a3a28f.png)
+
+* You can look up the rest of the node behavior by hover your mouse. there is tool tip you can use. also there is help button to explain some basic control like copy node, delete node and saving stuff.
 
 
