@@ -34,12 +34,12 @@ clone or download the addons folder and put it on your project, then activate th
 
 * You can look up the rest of the node behavior by hover your mouse. there is tool tip you can use. also there is help button to explain some basic control like copy node, delete node and saving stuff.
 
-## 3. Debugger
+## 4. Debugger
 * You can visualize current running btree instance in your game by click debug button, but your game must running first or debugger will not show anything.
 * Currently you only can see the status but if you need any fancy thing, please create an issue.
 * Debbuger
 * ![d1](https://user-images.githubusercontent.com/13792627/93017110-b1afbb80-f5f8-11ea-8c23-c07525fd1a19.png)
 * ![d2](https://user-images.githubusercontent.com/13792627/93017112-b2e0e880-f5f8-11ea-93d6-a3826869f878.png)
-
+* debugger will not work with mobile currently, only local machine is supported
 
 
