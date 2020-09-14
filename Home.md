@@ -41,5 +41,8 @@ clone or download the addons folder and put it on your project, then activate th
 * ![d1](https://user-images.githubusercontent.com/13792627/93017110-b1afbb80-f5f8-11ea-8c23-c07525fd1a19.png)
 * ![d2](https://user-images.githubusercontent.com/13792627/93017112-b2e0e880-f5f8-11ea-93d6-a3826869f878.png)
 * debugger will not work with mobile currently, only local machine is supported
+* you can pause a btree during debugging by pressing pause
+* you can step a btree during pause by pressing and hold step button
+
 
 
