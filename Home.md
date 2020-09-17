@@ -1,5 +1,6 @@
 # **Welcome to the addons-btree wiki!**
-
+Warning : is this the best way ? No. Nothing is perfect. The plugins is designed based on my game, i like to make it simple and throw the programming best practices out of the window. It have some of flaw in it but in my case it is perfect. You don't have to use this if it make your day bad. Try it it in 15 minutes if you don't think it fit your case please move along don't waste your time.
+ 
 ## 1. Instalation
 clone or download the addons folder and put it on your project, then activate the plugins in project settings
 
