@@ -44,6 +44,4 @@ clone or download the addons folder and put it on your project, then activate th
 * debugger will not work with mobile currently, only local machine is supported
 * you can pause a btree during debugging by pressing pause
 * you can step a btree during pause by pressing and hold step button
-
-
-
+* to perform hot reload, press debug when the game is running, close debugger  and back to BTEditor. Any saved changes in BTEditor will hot reload to your running game just like the script.
