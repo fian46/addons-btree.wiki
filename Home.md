@@ -21,7 +21,7 @@ clone or download the addons folder and put it on your project, then activate th
 ![5](https://user-images.githubusercontent.com/13792627/70872090-c10dc400-1fe8-11ea-8213-fe517ce4b4ff.png)
 * you also need a node to connect to the root or it will not running
 * to create a task / leaf node, you need to make a function with name start with "task_*()". for example to scan input the function name can be something like  "task_capture_input(task)" the function also need to accept one argument. this argument is flow control
-* the "task" argument for every task you can call succeed() to complete success or failed() to complete failed. if you not called anything then the task status is running. that means in the next tick it will called again until you call succeed() or failed()
+* the "task" argument for every task you can call succeed() to complete success or failed() to complete failed. if you not called anything then the task status is running. that means in the next tick it will called again until you call succeed() or failed(). to determined a task is init or not you can call is_init() in control flow. if true then the node is initialized, this is useful for a task that required such need to initialized something before for example computing a path.
 
 ![6](https://user-images.githubusercontent.com/13792627/70872235-e949f280-1fe9-11ea-8f5b-67c9a7834b4c.png)
 
@@ -44,4 +44,4 @@ clone or download the addons folder and put it on your project, then activate th
 * debugger will not work with mobile currently, only local machine is supported
 * you can pause a btree during debugging by pressing pause
 * you can step a btree during pause by pressing and hold step button
-* to perform hot reload, press debug when the game is running, close debugger  and back to BTEditor. Any saved changes in BTEditor will hot reload to your running game just like the script.
+* to perform hot reload go to BTEditor when game is running and change stuff after pressing save or CTRL + S it will update the game entirely. not only the running tree but also the same tree after it get instanced.
