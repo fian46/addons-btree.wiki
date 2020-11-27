@@ -45,3 +45,8 @@ clone or download the addons folder and put it on your project, then activate th
 * you can pause a btree during debugging by pressing pause
 * you can step a btree during pause by pressing and hold step button
 * to perform hot reload go to BTEditor when game is running and change stuff after pressing save or CTRL + S it will update the game entirely. not only the running tree but also the same tree after it get instanced.
+
+## 5. Tutorial
+* The tutorial is credited to this Youtube channel  [Vic Ben](https://www.youtube.com/channel/UCKfmrrk5hcgKiPHKN6mi4HA)
+* This is a great tutorial how to use the plugins [Video Link](https://youtu.be/HEnKCJ9AQ9E)
+* Again i have to thank to the Vic Ben to make this video.
